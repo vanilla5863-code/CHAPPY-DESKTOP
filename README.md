@@ -2,15 +2,15 @@
 
 Windows 11向けデスクトップアイコン文字色変更ツール / Desktop icon text color picker for Windows 11.
 
-**v1.0.3 · 2026-12-16 · CHAPPY LAB**
+**v1.0.4 · 2026-12-16 · CHAPPY LAB**
 
 ## ⬇️ 最新版のダウンロードはこちら
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.3/CHAPPY_NAME_COLOR_v1.0.3_Windows.zip)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.4/CHAPPY_NAME_COLOR_v1.0.4_Windows.zip)
 
-**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.3/CHAPPY_NAME_COLOR_v1.0.3_Windows.zip)**
+**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.4/CHAPPY_NAME_COLOR_v1.0.4_Windows.zip)**
 
-Windows 11 · 正式版 v1.0.3 · ZIP
+Windows 11 · 正式版 v1.0.4 · ZIP
 
 上の緑色のボタンをクリックすると、ダウンロードが始まります。
 
@@ -24,7 +24,7 @@ Windows 11 · 正式版 v1.0.3 · ZIP
 
 - カラーピッカーや6桁の色コードでアイコン名の文字色を変更。
 - 色をリアルタイムに反映し、保存した色は次回ツール起動時に適用。
-- ちらつきを抑えた色選択画面。タスクトレイ常駐なし。Windowsログイン時の保存色自動適用は任意（初期OFF）。
+- ちらつきを抑えた色選択画面。タスクトレイ表示なし。保存色の自動維持は任意（初期OFF）。ONの場合、軽量なバックグラウンドプロセスが動作します。
 - Windows 11（x64環境で動作確認済み）。.NET Framework 4.xのWindowsデスクトップ環境が必要。ほかの環境は未検証。
 
 ### 使い方
@@ -32,24 +32,24 @@ Windows 11 · 正式版 v1.0.3 · ZIP
 1. ZIPを解凍し、任意のフォルダーに保管してください。
 2. `CHAPPY_NAME_COLOR.exe` をダブルクリックしてください。管理者権限・PowerShell・インストーラーは不要です。必要ならEXEへのショートカットをデスクトップに作成してください。
 3. 好きな色を選び、「保存」を押してください。閉じるボタンで終了できます。
-4. 再起動後も保存色を使うには「Windows起動時に保存色を適用」にチェックを入れてください。ログイン時に色のみ適用し、終了します。
+4. デスクトップ更新や画面切り替え後も保存色を維持するには「保存色を自動維持（Windows起動時も）」にチェックを入れてください。
 5. 文字色が反映されない場合は「パフォーマンス オプションを開く」から、視覚効果の「デスクトップのアイコン名に影を付ける」をOFFにしてください。文字の影と任意の色は併用できません。
 
 ### 注意事項
 
-- 自動適用ONの場合、現在のユーザーのWindowsスタートアップにEXEを登録し、ログイン後に保存色を適用して終了します（デスクトップ準備待ちで最大約1分）。OFFで登録を解除します。Windowsのスタートアップ設定で無効にされている場合は実行されません。ログイン中のExplorer再起動には追従しません。EXEを移動・削除・旧版へ戻す前には自動適用をOFFにし、移動後に必要なら再度ONにしてください。
-- 「元の色に戻す」はツール起動時の色に戻します。保存値も変更する場合はその後「保存」を押してください。
+- 自動維持ONの場合、約1秒ごとに文字色を確認し、保存色と異なる場合だけ復元します。色選択画面の表示中は監視を一時停止します。Windowsのスタートアップ設定で無効にされている場合はログイン時に実行されません。EXEを移動・削除・旧版へ戻す前には自動維持をOFFにしてください。
+- 「元の色に戻す」はツール起動時の色に戻します。保存値も変更する場合はその後「保存」を押してください。自動維持ONで保存しなかった場合は、終了後に保存色へ戻ります。
 - 設定とログは `%LOCALAPPDATA%\CHAPPY DESKTOP` に保存します。終了時に診断ログをクリップボードへコピーする機能があります。
 - 未署名のEXEではWindows SmartScreenなどが警告・ブロックする場合があります。保護機能を無効化しないでください。配布元とSHA256を確認してください。
 - 使用をやめる場合は自動適用をOFFにしてからアプリを終了し、必要に応じて標準の視覚効果設定に戻してから、解凍したフォルダーや自分で作ったショートカットを削除してください。設定・ログは別途残ります。
 
 ## English
 
-Change the text color of Windows desktop icons with a color picker or a six-digit HEX color. Colors are previewed live and saved colors are reapplied the next time the tool starts. No tray resident process. Optional one-shot color restoration at Windows sign-in (off by default).
+Change the text color of Windows desktop icons with a color picker or a six-digit HEX color. Colors are previewed live and saved colors are reapplied the next time the tool starts. No tray icon. Optional continuous saved-color maintenance, including Windows sign-in (off by default).
 
 Extract the ZIP and run `CHAPPY_NAME_COLOR.exe`. No installer, administrator privileges or PowerShell required. Tested on Windows 11 x64; other environments are untested. Requires the Windows .NET Framework 4.x desktop environment.
 
-**Important:** Disable “Use drop shadows for icon labels on the desktop” in Performance Options if the color does not change. Custom text colors and icon text shadows cannot be used together. Enable the Windows startup checkbox to restore the saved color at sign-in and exit automatically. It registers the current executable in the current user startup list; uncheck before moving/deleting it or rolling back. Windows startup settings can disable the entry. Explorer restarts during a session are not monitored. Reopen the tool if needed. Settings and logs are stored under `%LOCALAPPDATA%\CHAPPY DESKTOP`. A diagnostic log is copied to the clipboard on exit. An unsigned executable may trigger security warnings; do not disable Windows security protections. Verify the publisher/source and SHA256 before use.
+**Important:** Disable “Use drop shadows for icon labels on the desktop” in Performance Options if the color does not change. Custom text colors and icon text shadows cannot be used together. Enable automatic color maintenance to restore the saved color after desktop refreshes and display changes. An optional background process checks approximately once per second and only writes the color if needed. Monitoring pauses while the picker is open. Uncheck before moving/deleting the executable or rolling back. Windows startup settings can disable automatic launch at sign-in. Settings and logs are stored under `%LOCALAPPDATA%\CHAPPY DESKTOP`. A diagnostic log is copied to the clipboard on exit. An unsigned executable may trigger security warnings; do not disable Windows security protections. Verify the publisher/source and SHA256 before use.
 
 ## 不具合報告 / Bug reports
 
