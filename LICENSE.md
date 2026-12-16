@@ -1,11 +1,11 @@
-# CHAPPY DESKTOP — Software License Agreement / ソフトウェア利用規約
+# CHAPPY NAME COLOR — Software License Agreement / ソフトウェア利用規約
 
 Developed by CHAPPY LAB.
 
 ## English
 
 ### 1. Permitted use
-CHAPPY DESKTOP is provided free of charge for personal and commercial use.
+CHAPPY NAME COLOR is provided free of charge for personal and commercial use.
 
 ### 2. Restrictions
 Unauthorized redistribution, resale, distribution of modified versions, and falsely claiming authorship are prohibited, except where permitted by applicable law.
@@ -25,7 +25,7 @@ Contact: [@seiichi5863 on X](https://x.com/seiichi5863)
 ## 日本語
 
 ### 1. 利用許可
-CHAPPY DESKTOPは、個人利用・業務利用・商用利用を問わず、無料で使用できます。
+CHAPPY NAME COLORは、個人利用・業務利用・商用利用を問わず、無料で使用できます。
 
 ### 2. 禁止事項
 法令で認められる場合を除き、無断再配布、転売、改造版の無断配布、開発者を偽る行為を禁止します。
