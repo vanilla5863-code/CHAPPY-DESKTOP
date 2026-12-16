@@ -4,11 +4,23 @@ Windows 11向けデスクトップアイコン文字色変更ツール / Desktop
 
 **v1.0.2 · 2026-12-16 · CHAPPY LAB**
 
-## ダウンロード / Download
+## ⬇️ 最新版のダウンロードはこちら
 
-[CHAPPY NAME COLOR v1.0.2 (ZIP)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.2/CHAPPY_NAME_COLOR_v1.0.2_Windows.zip)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.2/CHAPPY_NAME_COLOR_v1.0.2_Windows.zip)
 
-[更新履歴 / Releases](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases)
+**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.2/CHAPPY_NAME_COLOR_v1.0.2_Windows.zip)**
+
+Windows 11 · 正式版 v1.0.2 · ZIP
+
+上の緑色のボタンをクリックすると、ダウンロードが始まります。
+
+---
+
+[![Downloads](https://img.shields.io/github/downloads/vanilla5863-code/CHAPPY-NAME-COLOR/total?label=Downloads)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases) [![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-NAME-COLOR)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/latest) ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4) ![Price](https://img.shields.io/badge/Price-FREE-4c1)
+
+[更新履歴 / Releases](https://github.com/
+vanilla5863-code/CHAPPY-NAME-COLOR
+/releases)
 
 ## 日本語
 
