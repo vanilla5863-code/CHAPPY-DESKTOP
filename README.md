@@ -2,15 +2,15 @@
 
 Windows 11向けデスクトップアイコン文字色変更ツール / Desktop icon text color picker for Windows 11.
 
-**v1.0.5 · 2026-12-16 · CHAPPY LAB**
+**v1.0.6 · 2026-12-16 · CHAPPY LAB**
 
 ## ⬇️ 最新版のダウンロードはこちら
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.5/CHAPPY_NAME_COLOR_v1.0.5_Windows.zip)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.6/CHAPPY_NAME_COLOR_v1.0.6_Windows.zip)
 
-**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.5/CHAPPY_NAME_COLOR_v1.0.5_Windows.zip)**
+**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.6/CHAPPY_NAME_COLOR_v1.0.6_Windows.zip)**
 
-Windows 11 · 正式版 v1.0.5 · ZIP
+Windows 11 · 正式版 v1.0.6 · ZIP
 
 上の緑色のボタンをクリックすると、ダウンロードが始まります。
 
@@ -48,6 +48,13 @@ Windows 11 · 正式版 v1.0.5 · ZIP
 - 更新失敗時には旧版への復元を試みます。
 - SHA256による整合性確認を行いますが、独立したコード署名による発行者確認はありません。
 
+### アンインストール
+
+設定画面の「アンインストール」を押し、確認画面で「はい」を選択します。
+本体、自動起動登録、保存色、関連ログ、更新バックアップ、対象のデスクトップショートカットを削除します。
+説明書、無関係なファイル、開発用の成功版は残ります。別のバージョンが自動維持に登録されている場合は先に解除してください。
+削除後はデスクトップを更新し、必要に応じて文字の影を手動で戻してください。Windows PowerShellが必要です。
+
 ### 注意事項
 
 - 自動維持ONの場合、約1秒ごとに文字色を確認し、保存色と異なる場合だけ復元します。色選択画面の表示中は監視を一時停止します。Windowsのスタートアップ設定で無効にされている場合はログイン時に実行されません。EXEを移動・削除・旧版へ戻す前には自動維持をOFFにしてください。
@@ -75,6 +82,10 @@ Save the selected color before updating.
 The last three executable backups are retained.
 Rollback is attempted if updating fails.
 Checksums verify integrity, not independent code signing.
+
+### Uninstall
+
+Click Uninstall in the settings window and confirm. This removes the application EXE, startup registration, saved color, related logs, update backups and desktop shortcuts targeting the EXE. Documentation, unrelated files and development builds are preserved. Disable maintenance for other registered versions first. Refresh the desktop and restore label shadows manually if desired. Windows PowerShell is required.
 
 ## 不具合報告 / Bug reports
 
