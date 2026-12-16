@@ -2,15 +2,15 @@
 
 Windows 11向けデスクトップアイコン文字色変更ツール / Desktop icon text color picker for Windows 11.
 
-**v1.0.4 · 2026-12-16 · CHAPPY LAB**
+**v1.0.5 · 2026-12-16 · CHAPPY LAB**
 
 ## ⬇️ 最新版のダウンロードはこちら
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.4/CHAPPY_NAME_COLOR_v1.0.4_Windows.zip)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.5/CHAPPY_NAME_COLOR_v1.0.5_Windows.zip)
 
-**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.4/CHAPPY_NAME_COLOR_v1.0.4_Windows.zip)**
+**[こちらからダウンロード（無料）](https://github.com/vanilla5863-code/CHAPPY-NAME-COLOR/releases/download/v1.0.5/CHAPPY_NAME_COLOR_v1.0.5_Windows.zip)**
 
-Windows 11 · 正式版 v1.0.4 · ZIP
+Windows 11 · 正式版 v1.0.5 · ZIP
 
 上の緑色のボタンをクリックすると、ダウンロードが始まります。
 
@@ -35,6 +35,19 @@ Windows 11 · 正式版 v1.0.4 · ZIP
 4. デスクトップ更新や画面切り替え後も保存色を維持するには「保存色を自動維持（Windows起動時も）」にチェックを入れてください。
 5. 文字色が反映されない場合は「パフォーマンス オプションを開く」から、視覚効果の「デスクトップのアイコン名に影を付ける」をOFFにしてください。文字の影と任意の色は併用できません。
 
+### アップデート
+
+設定画面の「アップデートの確認」を押してください。
+新版が公開されている場合は、確認後に自動更新できます。
+ダウンロード・SHA256照合・EXEのバックアップ・入れ替え・再起動を自動で行います。
+
+- EXEは書き込み可能なフォルダーに保管してください。
+- EXEの名前は CHAPPY_NAME_COLOR.exe のままにしてください。
+- 更新前に必要な色を保存してください。
+- 更新前のEXEは同じフォルダー内の CHAPPY_NAME_COLOR.backups に直近3世代保存されます。
+- 更新失敗時には旧版への復元を試みます。
+- SHA256による整合性確認を行いますが、独立したコード署名による発行者確認はありません。
+
 ### 注意事項
 
 - 自動維持ONの場合、約1秒ごとに文字色を確認し、保存色と異なる場合だけ復元します。色選択画面の表示中は監視を一時停止します。Windowsのスタートアップ設定で無効にされている場合はログイン時に実行されません。EXEを移動・削除・旧版へ戻す前には自動維持をOFFにしてください。
@@ -50,6 +63,18 @@ Change the text color of Windows desktop icons with a color picker or a six-digi
 Extract the ZIP and run `CHAPPY_NAME_COLOR.exe`. No installer, administrator privileges or PowerShell required. Tested on Windows 11 x64; other environments are untested. Requires the Windows .NET Framework 4.x desktop environment.
 
 **Important:** Disable “Use drop shadows for icon labels on the desktop” in Performance Options if the color does not change. Custom text colors and icon text shadows cannot be used together. Enable automatic color maintenance to restore the saved color after desktop refreshes and display changes. An optional background process checks approximately once per second and only writes the color if needed. Monitoring pauses while the picker is open. Uncheck before moving/deleting the executable or rolling back. Windows startup settings can disable automatic launch at sign-in. Settings and logs are stored under `%LOCALAPPDATA%\CHAPPY DESKTOP`. A diagnostic log is copied to the clipboard on exit. An unsigned executable may trigger security warnings; do not disable Windows security protections. Verify the publisher/source and SHA256 before use.
+
+### Updates
+
+Click the update-check button in the settings window.
+When a newer stable release is available, confirm installation.
+The updater downloads and verifies SHA256, backs up the previous executable, replaces it and restarts the application.
+
+Keep the original executable filename in a writable folder.
+Save the selected color before updating.
+The last three executable backups are retained.
+Rollback is attempted if updating fails.
+Checksums verify integrity, not independent code signing.
 
 ## 不具合報告 / Bug reports
 
